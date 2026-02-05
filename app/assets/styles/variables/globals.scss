@@ -1,0 +1,30 @@
+:root {
+  --bg-primary-color: #F7F7F7;
+  --bg-secondary-color: #FFFFFF;
+  --bg-success-color: #EBFFED;
+
+  --font-family-main: "PT Sans", sans-serif;
+
+  --text-primary-color: #333333;
+  --text-secondary-color: #4E4E4E;
+  --text-tertiary-color: #8C8C8C;
+  --text-success-color: #30B25D;
+  --text-contrast-color: #FFFFFF;
+
+  --font-size-xs: 12px;
+  --font-size-s: 14px;
+  --font-size-m: 16px;
+  --font-size-l: 24px;
+
+  --accent-color: #FC8507;
+  --accent-secondary-color: #FFA218;
+
+  --button-primary-color: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-secondary-color) 100%);
+
+  --header-height: 68px;
+
+  --sidebar-width: 280px;
+  --sidebar-width-collapsed: 68px;
+
+  --border-light-color: #EEEEEE;
+}
